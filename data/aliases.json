@@ -1,0 +1,220 @@
+{
+  "_comment": "Intent/alias map for the Academic Phrasebank search script. 'triggers' are matched against the user's query (case-insensitive, word-boundary for single words); 'expand' adds low-weight search terms; 'sections' boosts hits from the listed section ids.",
+  "intents": [
+    {
+      "id": "research-gap",
+      "triggers": ["gap", "gaps", "research gap", "knowledge gap", "gap in the literature", "lack of research", "lack of studies", "paucity", "little research", "missing evidence", "under-researched", "underresearched", "neglected", "scarcity", "few studies", "not been studied", "unexplored", "what is missing", "missing", "lack"],
+      "expand": ["however", "little", "attention", "paid", "limitations", "gap", "paucity", "lack", "missing", "absent", "scarce", "few", "studies", "research", "remains", "unclear", "unknown"],
+      "sections": ["introducing-work", "reviewing-the-literature"],
+      "subs": ["gap", "lack", "paucity", "missing", "negative-outcomes", "inadequacies", "contradictory", "controversy", "identifying"]
+    },
+    {
+      "id": "introducing-work",
+      "triggers": ["introduction", "introduce", "introducing", "opening paragraph", "background", "context", "importance of the topic", "significance of the topic", "aim", "aims", "purpose", "objective", "objectives", "thesis statement", "research question", "research questions", "hypothesis", "hypotheses", "research design", "outline of the paper", "structure of the paper", "problem statement", "gap in the literature", "paper structure", "dissertation structure"],
+      "expand": ["importance", "central", "focus", "aim", "purpose", "hypothesis", "questions", "outline", "chapter", "background", "interest", "addressed", "significance", "study"],
+      "sections": ["introducing-work"]
+    },
+    {
+      "id": "reviewing-the-literature",
+      "triggers": ["literature review", "literature", "review of literature", "reviewing literature", "previous research", "previous studies", "prior research", "prior work", "related work", "related studies", "research gap", "knowledge gap", "gap", "gaps", "paucity", "lack of research", "lack of studies", "controversy", "debate", "state of the art", "synthesise", "synthesize", "cite", "citation", "quote", "quotation", "quoting", "summarise the literature", "summarize the literature", "historical perspective", "what is known", "established", "secondary sources"],
+      "expand": ["studies", "research", "previous", "reported", "literature", "gap", "lack", "paucity", "controversy", "evidence", "reviewed", "writers", "authors", "study"],
+      "sections": ["reviewing-the-literature"]
+    },
+    {
+      "id": "describing-methods",
+      "triggers": ["method", "methods", "methodology", "methodological", "procedure", "procedures", "process", "approach", "research design", "participants", "sample", "sampling", "questionnaire", "survey", "data collection", "statistical analysis", "statistical procedures", "materials", "apparatus", "protocol", "criteria", "selection", "experiment", "experimental", "validity", "reliability", "how the data were collected", "measures"],
+      "expand": ["participants", "data", "collected", "procedure", "used", "adopted", "sample", "questionnaire", "analysis", "software", "method", "design", "rejected", "criteria"],
+      "sections": ["describing-methods"]
+    },
+    {
+      "id": "reporting-results",
+      "triggers": ["result", "results", "findings", "finding", "table", "chart", "figure", "graph", "report results", "reporting results", "positive result", "negative result", "response rate", "interview", "interviews", "excerpt", "excerpts", "themes", "statistically significant", "significant result", "survey results"],
+      "expand": ["results", "table", "figure", "showed", "found", "indicated", "analysis", "responses", "participants", "significant", "data", "observed"],
+      "sections": ["reporting-results"]
+    },
+    {
+      "id": "discussing-findings",
+      "triggers": ["discussion", "discuss", "discussing", "interpret", "interpretation", "explanation", "explain findings", "explain the results", "implication", "implications", "future work", "further research", "recommendation", "recommendations", "unexpected", "unexpected outcome", "expected outcome", "supporting previous findings", "contradicting previous findings", "compare the result", "meaning of the findings", "what the findings mean"],
+      "expand": ["results", "findings", "suggest", "explain", "consistent", "previous", "evidence", "implications", "future", "hypotheses", "explanation", "outcome"],
+      "sections": ["discussing-findings"]
+    },
+    {
+      "id": "writing-conclusions",
+      "triggers": ["conclusion", "conclusions", "conclude", "concluding", "concluding paragraph", "summary", "summarise", "summarize", "strengths of the study", "limitation of the study", "limitations", "weakness of study", "weaknesses of the study", "contribution", "contribution of the study", "policy", "practice implications", "future research", "recommendation for practice", "final paragraph"],
+      "expand": ["study", "findings", "conclusion", "limitations", "future", "recommendations", "implications", "contribution", "strengths", "research"],
+      "sections": ["writing-conclusions", "discussing-findings"]
+    },
+    {
+      "id": "being-cautious",
+      "triggers": ["hedge", "hedging", "hedge words", "cautious", "cautiously", "caution", "uncertain", "uncertainty", "tentative", "tentatively", "mitigate", "soften", "overgeneralisation", "over-generalisation", "overgeneralization", "over-generalization", "generalisation", "generalization", "qualify", "qualifying", "tend", "tendency", "probability", "possibility", "doubt", "distance the writer"],
+      "expand": ["cautious", "may", "might", "could", "possible", "likely", "suggest", "appear", "seem", "tend", "generally", "caution", "probably", "perhaps"],
+      "sections": ["being-cautious"],
+      "subs": ["cautious", "devices-that-distance", "over-generalisation", "hedg", "tend"]
+    },
+    {
+      "id": "being-critical",
+      "triggers": ["critical", "critically", "critique", "criticise", "criticize", "criticism", "weakness", "weaknesses", "flaw", "flaws", "drawback", "drawbacks", "shortcoming", "shortcomings", "inadequacy", "inadequate", "inadequacies", "problem with", "problem with previous studies", "challenge", "question an author", "evaluate", "evaluating", "positive evaluation", "criticising an author", "criticizing an author"],
+      "expand": ["critics", "question", "weakness", "limitations", "fail", "fails", "inadequate", "challenged", "criticism", "problem", "shortcoming", "lack", "unsatisfactory", "criticised"],
+      "sections": ["being-critical"],
+      "subs": ["weakness", "inadequacies", "limitations", "criticis", "evaluating", "constructive", "problems-and-limitations"]
+    },
+    {
+      "id": "classifying-and-listing",
+      "triggers": ["classify", "classifying", "classification", "category", "categories", "types", "kinds", "groups", "grouping", "list", "listing", "headings", "divide into", "taxonomy", "typology", "consist of", "comprise", "categorise", "categorize", "classify a topic"],
+      "expand": ["types", "kinds", "categories", "classified", "grouped", "divided", "following", "groups", "list", "specific"],
+      "sections": ["classifying-and-listing"]
+    },
+    {
+      "id": "comparing-and-contrasting",
+      "triggers": ["compare", "comparing", "comparison", "contrast", "contrasting", "difference", "differences", "different", "similar", "similarity", "similarities", "unlike", "whereas", "while", "distinction", "differ", "same", "versus", "vs"],
+      "expand": ["different", "difference", "similar", "similarities", "compared", "contrast", "whereas", "while", "unlike", "both", "differences"],
+      "sections": ["comparing-and-contrasting"]
+    },
+    {
+      "id": "defining-terms",
+      "triggers": ["define", "definition", "definitions", "define a term", "term", "terms", "terminology", "means", "meaning", "what is", "refers to", "refer to", "concept", "construct", "acronym", "abbreviation", "clarify", "key terms", "operational definition"],
+      "expand": ["defined", "definition", "term", "refers", "means", "described", "concept", "called", "definition", "three-part"],
+      "sections": ["defining-terms"]
+    },
+    {
+      "id": "describing-trends-and-projections",
+      "triggers": ["trend", "trends", "line graph", "increase", "increased", "decrease", "decreased", "rise", "fall", "drop", "decline", "grow", "growth", "projection", "projections", "projecting", "forecast", "predict", "peak", "peaked", "low point", "high point", "fluctuate", "soar", "plummet", "sharp", "steady", "gradual", "trend description", "describing trends"],
+      "expand": ["increase", "decrease", "rise", "fall", "decline", "growth", "peak", "steep", "steady", "gradual", "sharp", "projected", "expected", "likely", "trend"],
+      "sections": ["describing-trends-and-projections"],
+      "subs": ["trend", "projecting", "high-and-low"]
+    },
+    {
+      "id": "describing-quantities",
+      "triggers": ["quantity", "quantities", "fraction", "fractions", "percentage", "percentages", "percent", "proportion", "proportions", "average", "mean", "range", "ratio", "majority", "minority", "half", "third", "quarter", "two-thirds", "amount", "number of", "describing quantities"],
+      "expand": ["half", "third", "quarter", "percent", "proportion", "average", "range", "majority", "minority", "respondents", "surveyed"],
+      "sections": ["describing-quantities"]
+    },
+    {
+      "id": "explaining-causality",
+      "triggers": ["cause", "causes", "causal", "causality", "causation", "effect", "effects", "because", "due to", "result in", "lead to", "leads to", "reason", "reasons", "consequence", "consequences", "factor", "factors", "contribute", "contribution to", "attribution", "attributed to", "explain why", "impact on", "influence", "agency"],
+      "expand": ["cause", "effect", "due", "result", "leads", "because", "contributes", "arises", "influence", "factor", "consequence", "attributed"],
+      "sections": ["explaining-causality"],
+      "subs": ["causality", "causal", "agency", "causes", "contributing"]
+    },
+    {
+      "id": "giving-examples-as-support",
+      "triggers": ["example", "examples", "for example", "instance", "for instance", "illustrate", "illustration", "case", "cases", "evidence example", "such as", "exemplify", "giving examples", "support with examples"],
+      "expand": ["example", "instance", "illustrate", "case", "including", "such", "e.g", "examples"],
+      "sections": ["giving-examples-as-support"]
+    },
+    {
+      "id": "indicating-shared-knowledge",
+      "triggers": ["shared knowledge", "common knowledge", "assume", "assumed", "assumption", "reader", "obviously", "clearly", "of course", "well known", "familiar", "conventional", "shared understanding", "reader knowledge"],
+      "expand": ["known", "understood", "clearly", "obviously", "course", "common", "generally", "assume", "shared"],
+      "sections": ["indicating-shared-knowledge"]
+    },
+    {
+      "id": "signalling-transition",
+      "triggers": ["transition", "transitions", "signpost", "signposting", "signalling", "signaling", "link", "linking", "move on", "next section", "preview", "previewing", "outline chapter", "summarise section", "summarize section", "reintroduce", "introduce new topic", "chapter overview", "structure of thesis", "moving to the next section", "section transition"],
+      "expand": ["section", "chapter", "following", "paper", "begins", "turn", "now", "summary", "overview", "next", "discussed"],
+      "sections": ["signalling-transition"]
+    },
+    {
+      "id": "writing-about-the-past",
+      "triggers": ["past", "past tense", "historical", "history", "earlier", "twentieth century", "last century", "historically", "present perfect", "since", "ago", "formerly", "traditional", "in the past", "writing about the past", "past research"],
+      "expand": ["past", "century", "recent", "decades", "since", "earlier", "traditional", "history", "years", "ago"],
+      "sections": ["writing-about-the-past"]
+    },
+    {
+      "id": "writing-abstracts",
+      "triggers": ["abstract", "abstracts", "summary of the paper", "structured abstract", "graphical abstract", "writing an abstract", "paper abstract"],
+      "expand": ["abstract", "study", "aims", "findings", "methods", "conclusions", "paper", "investigated", "summarises"],
+      "sections": ["writing-abstracts"]
+    },
+    {
+      "id": "writing-acknowledgements",
+      "triggers": ["acknowledgement", "acknowledgements", "acknowledgment", "acknowledgments", "thank", "thanks", "thanking", "gratitude", "supervisor", "funding", "dedicate", "dedication", "indebted", "acknowledgements section"],
+      "expand": ["thank", "gratitude", "indebted", "supervisor", "support", "funding", "appreciate", "thanks", "owe"],
+      "sections": ["writing-acknowledgements"]
+    },
+    {
+      "id": "academic-style",
+      "triggers": ["academic style", "style", "formal", "formality", "evidence-based", "nominalisation", "nominalization", "impersonal", "concise", "objective", "classical words", "academic writing style", "hedging style"],
+      "expand": ["writing", "academic", "noun", "evidence", "impersonal", "formal", "style", "cautious"],
+      "sections": ["academic-style"]
+    },
+    {
+      "id": "style-in-academic-presentations",
+      "triggers": ["presentation", "presentations", "slides", "talk", "conference talk", "seminar", "oral presentation", "speaking", "public speaking", "presenting"],
+      "expand": ["presentation", "talk", "slide", "outline", "conclude", "questions", "presenting"],
+      "sections": ["style-in-academic-presentations"]
+    },
+    {
+      "id": "british-and-us-spelling",
+      "triggers": ["spelling", "british", "american", "uk spelling", "us spelling", "american english", "british english", "ise", "ize", "yse", "yze", "centre", "center", "spell"],
+      "expand": ["spelling", "british", "american", "ise", "ize", "yse"],
+      "sections": ["british-and-us-spelling"]
+    },
+    {
+      "id": "gender-neutral-language",
+      "triggers": ["gender", "gender-neutral", "gender neutral", "sexist", "inclusive language", "they", "their", "he or she", "mankind", "gender bias"],
+      "expand": ["gender", "neutral", "they", "their", "humans", "individual", "language"],
+      "sections": ["gender-neutral-language"]
+    },
+    {
+      "id": "punctuation",
+      "triggers": ["punctuation", "comma", "commas", "colon", "semicolon", "semi-colon", "apostrophe", "full stop", "quotation marks", "dash", "hyphen", "quote marks", "punctuate"],
+      "expand": ["comma", "colon", "semicolon", "apostrophe", "quotation", "full", "stop", "marks"],
+      "sections": ["punctuation"]
+    },
+    {
+      "id": "article-use",
+      "triggers": ["article", "articles", "definite article", "indefinite article", "article use", "use of articles", "a an the", "the article"],
+      "expand": ["article", "noun", "plural", "uncountable", "the", "singular", "countable"],
+      "sections": ["article-use"]
+    },
+    {
+      "id": "sentence-structure",
+      "triggers": ["sentence", "sentences", "sentence structure", "clause", "clauses", "simple sentence", "complex sentence", "compound sentence", "subject verb", "syntax", "grammar", "sentence error"],
+      "expand": ["sentence", "subject", "verb", "clause", "complex", "dependent", "structure"],
+      "sections": ["sentence-structure"]
+    },
+    {
+      "id": "paragraph-structure",
+      "triggers": ["paragraph", "paragraphs", "topic sentence", "paragraph structure", "cohesion", "coherent", "coherence"],
+      "expand": ["paragraph", "theme", "sentence", "develop", "paragraphs", "topic"],
+      "sections": ["paragraph-structure"]
+    },
+    {
+      "id": "the-writing-process",
+      "triggers": ["writing process", "tips", "writer's block", "writers block", "planning", "drafting", "revising", "editing", "proofreading", "regular writing", "writing habits", "tips on writing", "how to write"],
+      "expand": ["writing", "planning", "draft", "write", "time", "tips", "process"],
+      "sections": ["the-writing-process"]
+    },
+    {
+      "id": "connecting-ideas",
+      "triggers": ["connecting words", "connector", "connectors", "transition words", "conjunctions", "linking words", "however", "therefore", "furthermore", "moreover", "subordinators", "connectives", "connecting ideas", "cohesive devices"],
+      "expand": ["however", "addition", "contrast", "therefore", "result", "although", "example", "firstly", "consequently", "moreover"],
+      "sections": ["connecting-ideas"]
+    },
+    {
+      "id": "commonly-used-verbs",
+      "triggers": ["verbs", "verb list", "academic verbs", "reporting verbs", "commonly used verbs", "action verbs", "verb"],
+      "expand": ["analyse", "argue", "demonstrate", "examine", "identify", "show", "suggest", "verbs"],
+      "sections": ["commonly-used-verbs"]
+    },
+    {
+      "id": "commonly-confused-words",
+      "triggers": ["confused words", "commonly confused", "affect effect", "its it's", "comprise consist", "practice practise", "principle principal", "their there", "misspelt", "misspelled", "commonly confused words"],
+      "expand": ["confused", "confusing", "spelling", "effect", "affect", "practice", "practise", "principal", "principle"],
+      "sections": ["commonly-confused-words"]
+    },
+    {
+      "id": "evidence-and-collocations",
+      "triggers": ["evidence", "collocation", "collocations", "evidence for", "strength of evidence", "little evidence", "strong evidence", "substantial evidence", "evidence that", "types of evidence"],
+      "expand": ["evidence", "strong", "limited", "suggest", "indicate", "supported", "clear", "convincing"],
+      "sections": ["evidence-and-collocations"]
+    },
+    {
+      "id": "about-academic-phrasebank",
+      "triggers": ["about phrasebank", "how to use", "reuse phrases", "plagiarism", "use of phrases", "sources of phrases", "phrasebank help"],
+      "expand": ["phrases", "reuse", "academic", "phrasebank", "writing"],
+      "sections": ["about-academic-phrasebank"]
+    }
+  ]
+}

@@ -1,0 +1,2008 @@
+{
+ "meta": {
+  "title": "Academic Phrasebank (5th edition, 2023 enhanced navigable PDF)",
+  "author": "Dr John Morley, The University of Manchester",
+  "copyright": "©2023 The University of Manchester. For the sole use of the individual who downloaded it. Do not redistribute.",
+  "pages": 159,
+  "note": "Page numbers are printed book page numbers (PDF page - 1).",
+  "generated": "2026-12-22T09:39:36.815Z",
+  "counts": {
+   "sections": 34,
+   "subsections": 192,
+   "phrases": 2095
+  }
+ },
+ "parts": [
+  {
+   "id": "about",
+   "title": "Front matter"
+  },
+  {
+   "id": "major-sections",
+   "title": "Major Sections (research paper / thesis sections)"
+  },
+  {
+   "id": "general-functions",
+   "title": "General Functions of Academic Writing"
+  },
+  {
+   "id": "notes",
+   "title": "Notes on Academic Writing"
+  },
+  {
+   "id": "useful-lists",
+   "title": "Useful Lists"
+  }
+ ],
+ "sections": [
+  {
+   "id": "about-academic-phrasebank",
+   "title": "About Academic Phrasebank",
+   "part": "about",
+   "kind": "notes",
+   "startPage": 5,
+   "endPage": 6,
+   "printedStart": 4,
+   "printedEnd": 5,
+   "textLength": 6951
+  },
+  {
+   "id": "introducing-work",
+   "title": "Introducing Work",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 8,
+   "endPage": 32,
+   "printedStart": 7,
+   "printedEnd": 31,
+   "subsections": [
+    {
+     "id": "establishing-the-importance-of-the-topic-for-the-discipline",
+     "title": "Establishing the importance of the topic for the discipline",
+     "page": 9,
+     "endPage": 9,
+     "phraseCount": 29,
+     "grid": false
+    },
+    {
+     "id": "establishing-the-importance-of-the-topic-for-the-discipline-time-frame-given",
+     "title": "Establishing the importance of the topic for the discipline: time frame given",
+     "page": 9,
+     "endPage": 10,
+     "phraseCount": 18,
+     "grid": true
+    },
+    {
+     "id": "establishing-the-importance-of-the-topic-for-the-world-or-society",
+     "title": "Establishing the importance of the topic for the world or society",
+     "page": 10,
+     "endPage": 11,
+     "phraseCount": 25,
+     "grid": true
+    },
+    {
+     "id": "establishing-the-importance-of-the-topic-for-the-world-or-society-time-frame-giv",
+     "title": "Establishing the importance of the topic for the world or society: time frame given",
+     "page": 11,
+     "endPage": 11,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "establishing-the-importance-of-the-topic-as-a-problem-to-be-addressed",
+     "title": "Establishing the importance of the topic as a problem to be addressed",
+     "page": 12,
+     "endPage": 12,
+     "phraseCount": 30,
+     "grid": true
+    },
+    {
+     "id": "referring-to-previous-work-to-establish-what-is-already-known",
+     "title": "Referring to previous work to establish what is already known",
+     "page": 13,
+     "endPage": 14,
+     "phraseCount": 32,
+     "grid": true
+    },
+    {
+     "id": "identifying-a-controversy-within-the-field-of-study",
+     "title": "Identifying a controversy within the field of study",
+     "page": 15,
+     "endPage": 15,
+     "phraseCount": 25,
+     "grid": true
+    },
+    {
+     "id": "noting-the-lack-of-or-paucity-of-previous-research",
+     "title": "Noting the lack of or paucity of previous research",
+     "page": 16,
+     "endPage": 18,
+     "phraseCount": 26,
+     "grid": true
+    },
+    {
+     "id": "highlighting-inadequacies-or-weaknesses-of-previous-studies-also-refer-to-being",
+     "title": "Highlighting inadequacies or weaknesses of previous studies (also refer to Being Critical)",
+     "page": 18,
+     "endPage": 21,
+     "phraseCount": 24,
+     "grid": true
+    },
+    {
+     "id": "general-reference-to-previous-research-or-scholarship-highlighting-negative-outc",
+     "title": "General reference to previous research or scholarship: highlighting negative outcomes",
+     "page": 21,
+     "endPage": 21,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "indicating-missing-weak-or-contradictory-evidence",
+     "title": "Indicating missing, weak, or contradictory evidence",
+     "page": 22,
+     "endPage": 22,
+     "phraseCount": 12,
+     "grid": true
+    },
+    {
+     "id": "identifying-a-knowledge-gap-in-the-field-of-study",
+     "title": "Identifying a knowledge gap in the field of study",
+     "page": 22,
+     "endPage": 24,
+     "phraseCount": 20,
+     "grid": true
+    },
+    {
+     "id": "stating-the-focus-aim-or-argument-of-a-short-paper",
+     "title": "Stating the focus, aim, or argument of a short paper",
+     "page": 24,
+     "endPage": 25,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "stating-the-aims-of-the-current-research-note-frequent-use-of-past-tense",
+     "title": "Stating the aims of the current research (note frequent use of past tense)",
+     "page": 26,
+     "endPage": 26,
+     "phraseCount": 14,
+     "grid": true
+    },
+    {
+     "id": "stating-purpose-of-the-current-research-with-reference-to-gaps-or-issues-in-the",
+     "title": "Stating purpose of the current research with reference to gaps or issues in the literature",
+     "page": 27,
+     "endPage": 27,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "stating-the-purpose-of-the-thesis-dissertation-or-research-article-note-use-of-p",
+     "title": "Stating the purpose of the thesis, dissertation, or research article (note use of present tense)",
+     "page": 27,
+     "endPage": 27,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "setting-out-the-research-questions-or-hypotheses",
+     "title": "Setting out the research questions or hypotheses",
+     "page": 27,
+     "endPage": 27,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "describing-the-research-design-and-the-methods-used",
+     "title": "Describing the research design and the methods used",
+     "page": 28,
+     "endPage": 28,
+     "phraseCount": 23,
+     "grid": true
+    },
+    {
+     "id": "explaining-the-significance-of-the-current-study",
+     "title": "Explaining the significance of the current study",
+     "page": 29,
+     "endPage": 29,
+     "phraseCount": 16,
+     "grid": true
+    },
+    {
+     "id": "giving-reasons-for-personal-interest-in-the-research-sometimes-found-in-the-huma",
+     "title": "Giving reasons for personal interest in the research (sometimes found in the humanities, and the applied human sciences)",
+     "page": 30,
+     "endPage": 30,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "explaining-keywords-also-refer-to-defining-terms",
+     "title": "Explaining keywords (also refer to Defining Terms)",
+     "page": 30,
+     "endPage": 30,
+     "phraseCount": 13,
+     "grid": false
+    },
+    {
+     "id": "describing-the-limitations-of-the-current-study",
+     "title": "Describing the limitations of the current study",
+     "page": 30,
+     "endPage": 30,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "outlining-the-structure-of-a-short-paper",
+     "title": "Outlining the structure of a short paper",
+     "page": 31,
+     "endPage": 31,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "outlining-the-structure-of-a-thesis-or-dissertation",
+     "title": "Outlining the structure of a thesis or dissertation",
+     "page": 31,
+     "endPage": 31,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "previewing-a-chapter",
+     "title": "Previewing a chapter",
+     "page": 32,
+     "endPage": 32,
+     "phraseCount": 7,
+     "grid": true
+    }
+   ],
+   "phraseCount": 385,
+   "hasIntro": true
+  },
+  {
+   "id": "reviewing-the-literature",
+   "title": "Reviewing the Literature",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 33,
+   "endPage": 47,
+   "printedStart": 32,
+   "printedEnd": 46,
+   "subsections": [
+    {
+     "id": "general-comments-on-the-relevant-literature",
+     "title": "General comments on the relevant literature",
+     "page": 33,
+     "endPage": 34,
+     "phraseCount": 16,
+     "grid": true
+    },
+    {
+     "id": "previous-research-a-historical-perspective",
+     "title": "Previous research: a historical perspective",
+     "page": 34,
+     "endPage": 34,
+     "phraseCount": 17,
+     "grid": false
+    },
+    {
+     "id": "previous-research-area-investigated-as-the-sentence-object",
+     "title": "Previous research: area investigated as the sentence object",
+     "page": 34,
+     "endPage": 35,
+     "phraseCount": 11,
+     "grid": true
+    },
+    {
+     "id": "previous-research-area-investigated-as-the-sentence-subject",
+     "title": "Previous research: area investigated as the sentence subject",
+     "page": 35,
+     "endPage": 35,
+     "phraseCount": 14,
+     "grid": false
+    },
+    {
+     "id": "previous-research-approaches-taken",
+     "title": "Previous research: approaches taken",
+     "page": 35,
+     "endPage": 36,
+     "phraseCount": 15,
+     "grid": true
+    },
+    {
+     "id": "previous-research-what-has-been-established-or-proposed",
+     "title": "Previous research: what has been established or proposed",
+     "page": 36,
+     "endPage": 37,
+     "phraseCount": 21,
+     "grid": true
+    },
+    {
+     "id": "stating-what-is-currently-known-about-the-topic",
+     "title": "Stating what is currently known about the topic",
+     "page": 38,
+     "endPage": 38,
+     "phraseCount": 11,
+     "grid": false
+    },
+    {
+     "id": "previous-research-highlighting-negative-outcomes",
+     "title": "Previous research: highlighting negative outcomes",
+     "page": 38,
+     "endPage": 38,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "reference-to-previous-research-important-studies",
+     "title": "Reference to previous research: important studies",
+     "page": 39,
+     "endPage": 39,
+     "phraseCount": 21,
+     "grid": true
+    },
+    {
+     "id": "referring-to-a-single-investigation-in-the-past-time-prominent",
+     "title": "Referring to a single investigation in the past: time prominent",
+     "page": 39,
+     "endPage": 39,
+     "phraseCount": 5,
+     "grid": true
+    },
+    {
+     "id": "referring-to-a-single-investigation-in-the-past-investigation-prominent",
+     "title": "Referring to a single investigation in the past: investigation prominent",
+     "page": 40,
+     "endPage": 40,
+     "phraseCount": 29,
+     "grid": true
+    },
+    {
+     "id": "referring-to-a-single-investigation-in-the-past-researcher-prominent",
+     "title": "Referring to a single investigation in the past: researcher prominent",
+     "page": 41,
+     "endPage": 41,
+     "phraseCount": 6,
+     "grid": true
+    },
+    {
+     "id": "referring-to-important-texts-in-the-area-of-interest",
+     "title": "Referring to important texts in the area of interest",
+     "page": 41,
+     "endPage": 41,
+     "phraseCount": 12,
+     "grid": false
+    },
+    {
+     "id": "describing-what-other-writers-do-in-their-published-work",
+     "title": "Describing what other writers do in their published work",
+     "page": 42,
+     "endPage": 42,
+     "phraseCount": 9,
+     "grid": true
+    },
+    {
+     "id": "referring-to-another-writers-idea-s-or-position",
+     "title": "Referring to another writer’s idea(s) or position",
+     "page": 43,
+     "endPage": 43,
+     "phraseCount": 2,
+     "grid": true
+    },
+    {
+     "id": "synthesising-sources-supporting-evidence-or-ideas",
+     "title": "Synthesising sources: supporting evidence or ideas",
+     "page": 43,
+     "endPage": 43,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "synthesising-sources-contrasting-evidence-or-ideas",
+     "title": "Synthesising sources: contrasting evidence or ideas",
+     "page": 44,
+     "endPage": 44,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "contrasting-sources-with-however-for-emphasis",
+     "title": "Contrasting sources with ‘however’ for emphasis",
+     "page": 44,
+     "endPage": 45,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "referring-to-secondary-sources",
+     "title": "Referring to secondary sources",
+     "page": 45,
+     "endPage": 45,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "some-ways-of-introducing-quotations",
+     "title": "Some ways of introducing quotations",
+     "page": 45,
+     "endPage": 45,
+     "phraseCount": 5,
+     "grid": true
+    },
+    {
+     "id": "summarising-the-studies-reviewed",
+     "title": "Summarising the studies reviewed",
+     "page": 46,
+     "endPage": 47,
+     "phraseCount": 18,
+     "grid": true
+    },
+    {
+     "id": "summarising-the-literature-review",
+     "title": "Summarising the literature review",
+     "page": 47,
+     "endPage": 47,
+     "phraseCount": 11,
+     "grid": false
+    }
+   ],
+   "phraseCount": 250,
+   "hasIntro": true
+  },
+  {
+   "id": "describing-methods",
+   "title": "Describing Methods",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 48,
+   "endPage": 57,
+   "printedStart": 47,
+   "printedEnd": 56,
+   "subsections": [
+    {
+     "id": "describing-previously-used-methods",
+     "title": "Describing previously used methods",
+     "page": 48,
+     "endPage": 49,
+     "phraseCount": 29,
+     "grid": true
+    },
+    {
+     "id": "indicating-the-methodology-for-the-current-research",
+     "title": "Indicating the methodology for the current research",
+     "page": 49,
+     "endPage": 49,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "giving-reasons-why-a-particular-method-was-adopted",
+     "title": "Giving reasons why a particular method was adopted",
+     "page": 50,
+     "endPage": 51,
+     "phraseCount": 23,
+     "grid": true
+    },
+    {
+     "id": "referring-to-the-literature-to-justify-a-method-or-approach",
+     "title": "Referring to the literature to justify a method or approach",
+     "page": 51,
+     "endPage": 51,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "indicating-the-use-of-an-established-method",
+     "title": "Indicating the use of an established method",
+     "page": 51,
+     "endPage": 51,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "giving-reasons-why-a-particular-method-was-rejected",
+     "title": "Giving reasons why a particular method was rejected",
+     "page": 51,
+     "endPage": 51,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "explaining-the-provenance-of-the-participants",
+     "title": "Explaining the provenance of the participants",
+     "page": 52,
+     "endPage": 52,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "describing-the-characteristics-of-the-participants",
+     "title": "Describing the characteristics of the participants",
+     "page": 52,
+     "endPage": 52,
+     "phraseCount": 12,
+     "grid": false
+    },
+    {
+     "id": "explaining-the-provenance-of-articles-for-review",
+     "title": "Explaining the provenance of articles for review",
+     "page": 52,
+     "endPage": 52,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "indicating-criteria-for-selection-or-inclusion-in-the-study",
+     "title": "Indicating criteria for selection or inclusion in the study",
+     "page": 52,
+     "endPage": 52,
+     "phraseCount": 12,
+     "grid": false
+    },
+    {
+     "id": "describing-the-process-typical-verbs-in-the-passive-form",
+     "title": "Describing the process: typical verbs in the passive form",
+     "page": 53,
+     "endPage": 53,
+     "phraseCount": 26,
+     "grid": true
+    },
+    {
+     "id": "describing-the-process-sequence-words",
+     "title": "Describing the process: sequence words",
+     "page": 54,
+     "endPage": 54,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "describing-the-process-using-instrument",
+     "title": "Describing the process: using + instrument",
+     "page": 55,
+     "endPage": 55,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "describing-the-process-adverbs-of-manner",
+     "title": "Describing the process: adverbs of manner",
+     "page": 55,
+     "endPage": 55,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "describing-the-process-infinitive-of-purpose",
+     "title": "Describing the process: infinitive of purpose",
+     "page": 55,
+     "endPage": 55,
+     "phraseCount": 23,
+     "grid": false
+    },
+    {
+     "id": "describing-the-process-expressing-purpose-with-for",
+     "title": "Describing the process: expressing purpose with for",
+     "page": 56,
+     "endPage": 56,
+     "phraseCount": 4,
+     "grid": false
+    },
+    {
+     "id": "describing-questionnaire-design",
+     "title": "Describing questionnaire design",
+     "page": 56,
+     "endPage": 57,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "describing-the-process-statistical-procedures",
+     "title": "Describing the process: statistical procedures",
+     "page": 57,
+     "endPage": 57,
+     "phraseCount": 13,
+     "grid": true
+    },
+    {
+     "id": "indicating-methodological-problems-or-limitations",
+     "title": "Indicating methodological problems or limitations",
+     "page": 57,
+     "endPage": 57,
+     "phraseCount": 9,
+     "grid": false
+    }
+   ],
+   "phraseCount": 222,
+   "hasIntro": true
+  },
+  {
+   "id": "reporting-results",
+   "title": "Reporting Results",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 58,
+   "endPage": 65,
+   "printedStart": 57,
+   "printedEnd": 64,
+   "subsections": [
+    {
+     "id": "referring-back-to-the-research-aims-or-procedures",
+     "title": "Referring back to the research aims or procedures",
+     "page": 58,
+     "endPage": 58,
+     "phraseCount": 18,
+     "grid": false
+    },
+    {
+     "id": "transition-moving-to-the-next-result",
+     "title": "Transition: moving to the next result",
+     "page": 58,
+     "endPage": 58,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "referring-to-data-in-a-table-or-chart",
+     "title": "Referring to data in a table or chart",
+     "page": 59,
+     "endPage": 59,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "highlighting-significant-data-in-a-table-or-chart",
+     "title": "Highlighting significant data in a table or chart",
+     "page": 60,
+     "endPage": 60,
+     "phraseCount": 17,
+     "grid": true
+    },
+    {
+     "id": "stating-a-positive-result",
+     "title": "Stating a positive result",
+     "page": 60,
+     "endPage": 60,
+     "phraseCount": 17,
+     "grid": false
+    },
+    {
+     "id": "stating-a-negative-result",
+     "title": "Stating a negative result",
+     "page": 61,
+     "endPage": 61,
+     "phraseCount": 17,
+     "grid": true
+    },
+    {
+     "id": "reporting-positive-and-negative-reactions",
+     "title": "Reporting positive and negative reactions",
+     "page": 61,
+     "endPage": 61,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "highlighting-interesting-or-surprising-results",
+     "title": "Highlighting interesting or surprising results",
+     "page": 62,
+     "endPage": 62,
+     "phraseCount": 12,
+     "grid": true
+    },
+    {
+     "id": "surveys-and-interviews-reporting-response-rates",
+     "title": "Surveys and interviews: Reporting response rates",
+     "page": 62,
+     "endPage": 62,
+     "phraseCount": 13,
+     "grid": false
+    },
+    {
+     "id": "surveys-and-interviews-reporting-proportions",
+     "title": "Surveys and interviews: Reporting proportions",
+     "page": 63,
+     "endPage": 63,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "surveys-and-interviews-reporting-themes",
+     "title": "Surveys and interviews: Reporting themes",
+     "page": 63,
+     "endPage": 63,
+     "phraseCount": 20,
+     "grid": false
+    },
+    {
+     "id": "surveys-and-interviews-introducing-excerpts-from-interview-data",
+     "title": "Surveys and interviews: Introducing excerpts from interview data",
+     "page": 63,
+     "endPage": 63,
+     "phraseCount": 13,
+     "grid": false
+    },
+    {
+     "id": "surveys-and-interviews-reporting-participants-views",
+     "title": "Surveys and interviews: Reporting participants’ views",
+     "page": 64,
+     "endPage": 64,
+     "phraseCount": 17,
+     "grid": true
+    },
+    {
+     "id": "summarising-the-results-section",
+     "title": "Summarising the results section",
+     "page": 65,
+     "endPage": 65,
+     "phraseCount": 9,
+     "grid": false
+    }
+   ],
+   "phraseCount": 180,
+   "hasIntro": true
+  },
+  {
+   "id": "discussing-findings",
+   "title": "Discussing Findings",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 66,
+   "endPage": 73,
+   "printedStart": 65,
+   "printedEnd": 72,
+   "subsections": [
+    {
+     "id": "providing-background-information-reference-to-the-literature",
+     "title": "Providing background information: reference to the literature",
+     "page": 66,
+     "endPage": 66,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "providing-background-information-reference-to-the-purpose-of-the-study",
+     "title": "Providing background information: reference to the purpose of the study",
+     "page": 66,
+     "endPage": 66,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "restating-a-result-or-one-of-several-results",
+     "title": "Restating a result or one of several results",
+     "page": 66,
+     "endPage": 66,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "pointing-out-interesting-or-important-findings",
+     "title": "Pointing out interesting or important findings",
+     "page": 67,
+     "endPage": 67,
+     "phraseCount": 5,
+     "grid": true
+    },
+    {
+     "id": "indicating-an-unexpected-outcome",
+     "title": "Indicating an unexpected outcome",
+     "page": 67,
+     "endPage": 67,
+     "phraseCount": 16,
+     "grid": false
+    },
+    {
+     "id": "indicating-an-expected-outcome",
+     "title": "Indicating an expected outcome",
+     "page": 67,
+     "endPage": 67,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "comparing-the-result-supporting-previous-findings",
+     "title": "Comparing the result: supporting previous findings",
+     "page": 68,
+     "endPage": 68,
+     "phraseCount": 15,
+     "grid": true
+    },
+    {
+     "id": "comparing-the-result-contradicting-previous-findings",
+     "title": "Comparing the result: contradicting previous findings",
+     "page": 68,
+     "endPage": 68,
+     "phraseCount": 13,
+     "grid": false
+    },
+    {
+     "id": "offering-an-explanation-for-the-findings",
+     "title": "Offering an explanation for the findings",
+     "page": 69,
+     "endPage": 69,
+     "phraseCount": 30,
+     "grid": true
+    },
+    {
+     "id": "advising-cautious-interpretation-of-the-findings",
+     "title": "Advising cautious interpretation of the findings",
+     "page": 70,
+     "endPage": 70,
+     "phraseCount": 17,
+     "grid": true
+    },
+    {
+     "id": "commenting-on-the-findings",
+     "title": "Commenting on the findings",
+     "page": 70,
+     "endPage": 71,
+     "phraseCount": 6,
+     "grid": true
+    },
+    {
+     "id": "suggesting-general-hypotheses",
+     "title": "Suggesting general hypotheses",
+     "page": 71,
+     "endPage": 71,
+     "phraseCount": 16,
+     "grid": false
+    },
+    {
+     "id": "noting-implications-of-the-findings",
+     "title": "Noting implications of the findings",
+     "page": 72,
+     "endPage": 72,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "suggestions-for-future-work",
+     "title": "Suggestions for future work",
+     "page": 73,
+     "endPage": 73,
+     "phraseCount": 19,
+     "grid": true
+    }
+   ],
+   "phraseCount": 178,
+   "hasIntro": true
+  },
+  {
+   "id": "writing-conclusions",
+   "title": "Writing Conclusions",
+   "part": "major-sections",
+   "kind": "phrases",
+   "startPage": 74,
+   "endPage": 83,
+   "printedStart": 73,
+   "printedEnd": 82,
+   "subsections": [
+    {
+     "id": "referring-back-to-the-purpose-of-the-paper-or-study",
+     "title": "Referring back to the purpose of the paper or study",
+     "page": 74,
+     "endPage": 75,
+     "phraseCount": 11,
+     "grid": true
+    },
+    {
+     "id": "summarising-the-main-research-findings",
+     "title": "Summarising the main research findings",
+     "page": 75,
+     "endPage": 75,
+     "phraseCount": 15,
+     "grid": false
+    },
+    {
+     "id": "suggesting-implications-for-what-is-already-known",
+     "title": "Suggesting implications for what is already known",
+     "page": 75,
+     "endPage": 75,
+     "phraseCount": 20,
+     "grid": false
+    },
+    {
+     "id": "explaining-the-significance-of-the-findings-or-contribution-of-the-study",
+     "title": "Explaining the significance of the findings or contribution of the study",
+     "page": 76,
+     "endPage": 78,
+     "phraseCount": 25,
+     "grid": true
+    },
+    {
+     "id": "commenting-on-the-strengths-of-the-current-study",
+     "title": "Commenting on the strengths of the current study",
+     "page": 78,
+     "endPage": 78,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "introducing-the-limitations-of-the-current-study",
+     "title": "Introducing the limitations of the current study",
+     "page": 78,
+     "endPage": 78,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "detailing-specific-limitations",
+     "title": "Detailing specific limitations",
+     "page": 79,
+     "endPage": 80,
+     "phraseCount": 28,
+     "grid": true
+    },
+    {
+     "id": "acknowledging-limitation-s-whilst-stating-a-finding-or-contribution",
+     "title": "Acknowledging limitation(s) whilst stating a finding or contribution",
+     "page": 80,
+     "endPage": 80,
+     "phraseCount": 6,
+     "grid": false
+    },
+    {
+     "id": "making-recommendations-for-further-research-work",
+     "title": "Making recommendations for further research work",
+     "page": 80,
+     "endPage": 82,
+     "phraseCount": 29,
+     "grid": true
+    },
+    {
+     "id": "implications-and-or-recommendations-for-practice-or-policy",
+     "title": "Implications and/or recommendations for practice or policy",
+     "page": 83,
+     "endPage": 83,
+     "phraseCount": 24,
+     "grid": false
+    }
+   ],
+   "phraseCount": 175,
+   "hasIntro": true
+  },
+  {
+   "id": "being-cautious",
+   "title": "Being Cautious",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 85,
+   "endPage": 88,
+   "printedStart": 84,
+   "printedEnd": 87,
+   "subsections": [
+    {
+     "id": "devices-that-distance-the-writer-from-a-proposition",
+     "title": "Devices that distance the writer from a proposition",
+     "page": 85,
+     "endPage": 85,
+     "phraseCount": 14,
+     "grid": false
+    },
+    {
+     "id": "being-cautious-when-giving-explanations",
+     "title": "Being cautious when giving explanations",
+     "page": 85,
+     "endPage": 86,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "being-cautious-when-explaining-results-refer-to-discussing-findings",
+     "title": "Being cautious when explaining results (Refer to: Discussing Findings)",
+     "page": 86,
+     "endPage": 86,
+     "phraseCount": 11,
+     "grid": false
+    },
+    {
+     "id": "advising-cautious-interpretation-of-results-refer-to-discussing-findings",
+     "title": "Advising cautious interpretation of results (Refer to: Discussing Findings)",
+     "page": 86,
+     "endPage": 86,
+     "phraseCount": 13,
+     "grid": true
+    },
+    {
+     "id": "being-cautious-when-discussing-implications-or-recommendations",
+     "title": "Being cautious when discussing implications or recommendations",
+     "page": 87,
+     "endPage": 87,
+     "phraseCount": 14,
+     "grid": false
+    },
+    {
+     "id": "being-cautious-when-writing-about-the-future",
+     "title": "Being cautious when writing about the future",
+     "page": 87,
+     "endPage": 87,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "devices-for-avoiding-over-generalisation-qualifying-with-in-general-generally",
+     "title": "Devices for avoiding over-generalisation: qualifying with in general, generally",
+     "page": 87,
+     "endPage": 87,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "devices-for-avoiding-over-generalisation-using-the-words-tend-tendency",
+     "title": "Devices for avoiding over-generalisation: using the words tend, tendency",
+     "page": 88,
+     "endPage": 88,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "devices-for-avoiding-over-generalisation-using-qualifying-phrases-and-adverbs",
+     "title": "Devices for avoiding over-generalisation: using qualifying phrases and adverbs",
+     "page": 88,
+     "endPage": 88,
+     "phraseCount": 0,
+     "grid": true
+    }
+   ],
+   "phraseCount": 68,
+   "hasIntro": true
+  },
+  {
+   "id": "being-critical",
+   "title": "Being Critical",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 89,
+   "endPage": 99,
+   "printedStart": 88,
+   "printedEnd": 98,
+   "subsections": [
+    {
+     "id": "introductory-phrases",
+     "title": "Introductory phrases",
+     "page": 89,
+     "endPage": 89,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "highlighting-inadequacies-of-previous-studies",
+     "title": "Highlighting inadequacies of previous studies",
+     "page": 89,
+     "endPage": 90,
+     "phraseCount": 23,
+     "grid": true
+    },
+    {
+     "id": "identifying-a-weakness-in-a-single-study-or-paper",
+     "title": "Identifying a weakness in a single study or paper",
+     "page": 90,
+     "endPage": 92,
+     "phraseCount": 12,
+     "grid": true
+    },
+    {
+     "id": "introducing-problems-and-limitations-with-a-theory-or-argument",
+     "title": "Introducing problems and limitations with a theory or argument",
+     "page": 93,
+     "endPage": 93,
+     "phraseCount": 25,
+     "grid": true
+    },
+    {
+     "id": "introducing-problems-and-limitations-with-a-method-or-practice",
+     "title": "Introducing problems and limitations with a method or practice",
+     "page": 94,
+     "endPage": 94,
+     "phraseCount": 20,
+     "grid": true
+    },
+    {
+     "id": "criticising-an-author-or-an-authors-work",
+     "title": "Criticising an author or an author’s work",
+     "page": 95,
+     "endPage": 96,
+     "phraseCount": 16,
+     "grid": true
+    },
+    {
+     "id": "offering-constructive-suggestions",
+     "title": "Offering constructive suggestions",
+     "page": 97,
+     "endPage": 97,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "evaluating-work-positively",
+     "title": "Evaluating work positively",
+     "page": 97,
+     "endPage": 98,
+     "phraseCount": 18,
+     "grid": true
+    },
+    {
+     "id": "introducing-the-critical-responses-of-individual-writers",
+     "title": "Introducing the critical responses of individual writers",
+     "page": 99,
+     "endPage": 99,
+     "phraseCount": 22,
+     "grid": true
+    },
+    {
+     "id": "introducing-a-section-of-text-which-has-a-critical-purpose",
+     "title": "Introducing a section of text which has a critical purpose",
+     "page": 99,
+     "endPage": 99,
+     "phraseCount": 0,
+     "grid": true
+    }
+   ],
+   "phraseCount": 154,
+   "hasIntro": true
+  },
+  {
+   "id": "classifying-and-listing",
+   "title": "Classifying and Listing",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 100,
+   "endPage": 102,
+   "printedStart": 99,
+   "printedEnd": 101,
+   "subsections": [
+    {
+     "id": "classifying-a-topic",
+     "title": "Classifying a topic",
+     "page": 100,
+     "endPage": 100,
+     "phraseCount": 11,
+     "grid": true
+    },
+    {
+     "id": "specific-classifications",
+     "title": "Specific classifications",
+     "page": 100,
+     "endPage": 101,
+     "phraseCount": 11,
+     "grid": true
+    },
+    {
+     "id": "commenting-on-a-system-of-classification-positive-or-neutral",
+     "title": "Commenting on a system of classification: positive or neutral",
+     "page": 101,
+     "endPage": 101,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "commenting-on-a-system-of-classification-negative",
+     "title": "Commenting on a system of classification: negative",
+     "page": 102,
+     "endPage": 102,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "introducing-lists",
+     "title": "Introducing lists",
+     "page": 102,
+     "endPage": 102,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "referring-to-other-peoples-lists",
+     "title": "Referring to other people’s lists",
+     "page": 102,
+     "endPage": 102,
+     "phraseCount": 5,
+     "grid": false
+    }
+   ],
+   "phraseCount": 37,
+   "hasIntro": true
+  },
+  {
+   "id": "comparing-and-contrasting",
+   "title": "Comparing and Contrasting",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 103,
+   "endPage": 106,
+   "printedStart": 102,
+   "printedEnd": 105,
+   "subsections": [
+    {
+     "id": "introducing-differences",
+     "title": "Introducing differences",
+     "page": 103,
+     "endPage": 103,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "introducing-similarities",
+     "title": "Introducing similarities",
+     "page": 104,
+     "endPage": 104,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "comparing-within-one-sentence-using-subordinating-adverbs",
+     "title": "Comparing within one sentence using subordinating adverbs",
+     "page": 104,
+     "endPage": 104,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "comparing-within-one-sentence-using-prepositional-phrases",
+     "title": "Comparing within one sentence using prepositional phrases",
+     "page": 104,
+     "endPage": 104,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "comparing-within-one-sentence-using-contrastive-verbs",
+     "title": "Comparing within one sentence using contrastive verbs",
+     "page": 104,
+     "endPage": 104,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "comparing-within-one-sentence-using-comparative-forms",
+     "title": "Comparing within one sentence using comparative forms",
+     "page": 105,
+     "endPage": 105,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "indicating-difference-across-two-sentences",
+     "title": "Indicating difference across two sentences",
+     "page": 105,
+     "endPage": 105,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "indicating-similarity-across-two-sentences",
+     "title": "Indicating similarity across two sentences",
+     "page": 106,
+     "endPage": 106,
+     "phraseCount": 0,
+     "grid": true
+    }
+   ],
+   "phraseCount": 28,
+   "hasIntro": true
+  },
+  {
+   "id": "defining-terms",
+   "title": "Defining Terms",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 107,
+   "endPage": 111,
+   "printedStart": 106,
+   "printedEnd": 110,
+   "subsections": [
+    {
+     "id": "introductory-phrases",
+     "title": "Introductory phrases",
+     "page": 107,
+     "endPage": 107,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "simple-three-part-definitions",
+     "title": "Simple three-part definitions",
+     "page": 107,
+     "endPage": 107,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "general-meanings-or-application-of-meanings",
+     "title": "General meanings or application of meanings",
+     "page": 108,
+     "endPage": 108,
+     "phraseCount": 9,
+     "grid": true
+    },
+    {
+     "id": "indicating-varying-definitions",
+     "title": "Indicating varying definitions",
+     "page": 108,
+     "endPage": 108,
+     "phraseCount": 9,
+     "grid": true
+    },
+    {
+     "id": "indicating-difficulties-in-defining-a-term",
+     "title": "Indicating difficulties in defining a term",
+     "page": 109,
+     "endPage": 109,
+     "phraseCount": 16,
+     "grid": true
+    },
+    {
+     "id": "referring-to-peoples-definitions-author-prominent",
+     "title": "Referring to people’s definitions: author prominent",
+     "page": 109,
+     "endPage": 109,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "referring-to-peoples-definitions-author-non-prominent",
+     "title": "Referring to people’s definitions: author non-prominent",
+     "page": 109,
+     "endPage": 109,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "commenting-on-a-definition",
+     "title": "Commenting on a definition",
+     "page": 110,
+     "endPage": 110,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "specifying-terms-that-are-used-in-an-essay-or-thesis",
+     "title": "Specifying terms that are used in an essay or thesis",
+     "page": 111,
+     "endPage": 111,
+     "phraseCount": 9,
+     "grid": false
+    }
+   ],
+   "phraseCount": 70,
+   "hasIntro": true
+  },
+  {
+   "id": "describing-trends-and-projections",
+   "title": "Describing Trends and Projections",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 112,
+   "endPage": 113,
+   "printedStart": 111,
+   "printedEnd": 112,
+   "subsections": [
+    {
+     "id": "describing-trends",
+     "title": "Describing trends",
+     "page": 112,
+     "endPage": 112,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "highlighting-a-trend-in-a-table-or-chart",
+     "title": "Highlighting a trend in a table or chart",
+     "page": 112,
+     "endPage": 112,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "describing-high-and-low-points-in-figures",
+     "title": "Describing high and low points in figures",
+     "page": 112,
+     "endPage": 112,
+     "phraseCount": 6,
+     "grid": false
+    },
+    {
+     "id": "projecting-trends",
+     "title": "Projecting trends",
+     "page": 113,
+     "endPage": 113,
+     "phraseCount": 0,
+     "grid": true
+    }
+   ],
+   "phraseCount": 6,
+   "hasIntro": true
+  },
+  {
+   "id": "describing-quantities",
+   "title": "Describing Quantities",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 114,
+   "endPage": 115,
+   "printedStart": 113,
+   "printedEnd": 114,
+   "subsections": [
+    {
+     "id": "describing-fractions-and-percentages",
+     "title": "Describing fractions and percentages",
+     "page": 114,
+     "endPage": 114,
+     "phraseCount": 16,
+     "grid": true
+    },
+    {
+     "id": "describing-averages",
+     "title": "Describing averages",
+     "page": 115,
+     "endPage": 115,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "describing-ranges",
+     "title": "Describing ranges",
+     "page": 115,
+     "endPage": 115,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "describing-ratios-and-proportions",
+     "title": "Describing ratios and proportions",
+     "page": 115,
+     "endPage": 115,
+     "phraseCount": 5,
+     "grid": true
+    }
+   ],
+   "phraseCount": 37,
+   "hasIntro": true
+  },
+  {
+   "id": "explaining-causality",
+   "title": "Explaining Causality",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 116,
+   "endPage": 119,
+   "printedStart": 115,
+   "printedEnd": 118,
+   "subsections": [
+    {
+     "id": "verbs-indicating-causality",
+     "title": "Verbs indicating causality",
+     "page": 116,
+     "endPage": 116,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "nouns-indicating-causality",
+     "title": "Nouns indicating causality",
+     "page": 116,
+     "endPage": 116,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "prepositional-phrases-indicating-causality",
+     "title": "Prepositional phrases indicating causality",
+     "page": 116,
+     "endPage": 116,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "sentence-connectors-indicating-causality",
+     "title": "Sentence connectors indicating causality",
+     "page": 117,
+     "endPage": 117,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "adverbial-elements-indicating-causality",
+     "title": "Adverbial elements indicating causality",
+     "page": 117,
+     "endPage": 117,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "nouns-indicating-contributing-agency",
+     "title": "Nouns indicating contributing agency",
+     "page": 117,
+     "endPage": 117,
+     "phraseCount": 10,
+     "grid": true
+    },
+    {
+     "id": "verbs-indicating-contributing-agency",
+     "title": "Verbs indicating contributing agency",
+     "page": 118,
+     "endPage": 118,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "indicating-a-possible-causal-relationship",
+     "title": "Indicating a possible causal relationship",
+     "page": 119,
+     "endPage": 119,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "indicating-a-possible-association",
+     "title": "Indicating a possible association",
+     "page": 119,
+     "endPage": 119,
+     "phraseCount": 6,
+     "grid": false
+    },
+    {
+     "id": "speculating-on-causes-in-the-past",
+     "title": "Speculating on causes in the past",
+     "page": 119,
+     "endPage": 119,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "verbs-describing-activity-to-understand-causes",
+     "title": "Verbs describing activity to understand causes",
+     "page": 119,
+     "endPage": 119,
+     "phraseCount": 0,
+     "grid": true
+    }
+   ],
+   "phraseCount": 31,
+   "hasIntro": true
+  },
+  {
+   "id": "giving-examples-as-support",
+   "title": "Giving Examples as Support",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 120,
+   "endPage": 121,
+   "printedStart": 119,
+   "printedEnd": 120,
+   "subsections": [
+    {
+     "id": "giving-examples-as-the-main-information-in-a-sentence",
+     "title": "Giving examples as the main information in a sentence",
+     "page": 120,
+     "endPage": 120,
+     "phraseCount": 21,
+     "grid": true
+    },
+    {
+     "id": "giving-examples-as-additional-information-in-a-sentence",
+     "title": "Giving examples as additional information in a sentence",
+     "page": 121,
+     "endPage": 121,
+     "phraseCount": 5,
+     "grid": false
+    },
+    {
+     "id": "reporting-cases-as-support",
+     "title": "Reporting cases as support",
+     "page": 121,
+     "endPage": 121,
+     "phraseCount": 14,
+     "grid": true
+    }
+   ],
+   "phraseCount": 40,
+   "hasIntro": true
+  },
+  {
+   "id": "indicating-shared-knowledge",
+   "title": "Indicating Shared Knowledge or Understanding",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 122,
+   "endPage": 123,
+   "printedStart": 121,
+   "printedEnd": 122,
+   "subsections": [
+    {
+     "id": "assuming-shared-understanding-with-the-reader",
+     "title": "Assuming shared understanding with the reader",
+     "page": 122,
+     "endPage": 122,
+     "phraseCount": 8,
+     "grid": true
+    },
+    {
+     "id": "indicating-shared-knowledge-within-a-discipline",
+     "title": "Indicating shared knowledge within a discipline",
+     "page": 123,
+     "endPage": 123,
+     "phraseCount": 9,
+     "grid": true
+    }
+   ],
+   "phraseCount": 17,
+   "hasIntro": true
+  },
+  {
+   "id": "signalling-transition",
+   "title": "Signalling Transition",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 124,
+   "endPage": 127,
+   "printedStart": 123,
+   "printedEnd": 126,
+   "subsections": [
+    {
+     "id": "previewing-a-section-of-text",
+     "title": "Previewing a section of text",
+     "page": 124,
+     "endPage": 124,
+     "phraseCount": 7,
+     "grid": true
+    },
+    {
+     "id": "previewing-a-short-paper-also-refer-to-introducing-work",
+     "title": "Previewing a short paper (also refer to Introducing Work)",
+     "page": 125,
+     "endPage": 125,
+     "phraseCount": 4,
+     "grid": true
+    },
+    {
+     "id": "previewing-a-chapter-or-section",
+     "title": "Previewing a chapter or section",
+     "page": 125,
+     "endPage": 125,
+     "phraseCount": 12,
+     "grid": true
+    },
+    {
+     "id": "introducing-a-new-topic-or-aspect-of-a-topic",
+     "title": "Introducing a new topic or aspect of a topic",
+     "page": 126,
+     "endPage": 126,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "reintroducing-a-topic",
+     "title": "Reintroducing a topic",
+     "page": 126,
+     "endPage": 126,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "moving-from-one-section-to-the-next",
+     "title": "Moving from one section to the next",
+     "page": 126,
+     "endPage": 126,
+     "phraseCount": 14,
+     "grid": false
+    },
+    {
+     "id": "moving-from-one-section-to-the-next-whilst-indicating-addition-contrast-or-oppos",
+     "title": "Moving from one section to the next whilst indicating addition, contrast or opposition",
+     "page": 126,
+     "endPage": 126,
+     "phraseCount": 7,
+     "grid": false
+    },
+    {
+     "id": "summarising-a-section-or-chapter",
+     "title": "Summarising a section or chapter",
+     "page": 127,
+     "endPage": 127,
+     "phraseCount": 9,
+     "grid": false
+    },
+    {
+     "id": "previewing-a-following-chapter",
+     "title": "Previewing a following chapter",
+     "page": 127,
+     "endPage": 127,
+     "phraseCount": 5,
+     "grid": true
+    }
+   ],
+   "phraseCount": 77,
+   "hasIntro": true
+  },
+  {
+   "id": "writing-about-the-past",
+   "title": "Writing about the Past",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 128,
+   "endPage": 129,
+   "printedStart": 127,
+   "printedEnd": 128,
+   "subsections": [
+    {
+     "id": "time-phrases-associated-with-the-simple-past-tense-specific-times-or-periods-of",
+     "title": "Time phrases associated with the simple past tense: specific times or periods of time in the past",
+     "page": 128,
+     "endPage": 128,
+     "phraseCount": 0,
+     "grid": true
+    },
+    {
+     "id": "describing-research-history-with-past-tense-constructions",
+     "title": "Describing research history with past tense constructions",
+     "page": 128,
+     "endPage": 128,
+     "phraseCount": 8,
+     "grid": false
+    },
+    {
+     "id": "time-phrases-associated-with-the-use-of-the-present-perfect-tense-past-and-prese",
+     "title": "Time phrases associated with the use of the present perfect tense: past and present connected",
+     "page": 129,
+     "endPage": 129,
+     "phraseCount": 15,
+     "grid": false
+    },
+    {
+     "id": "the-present-perfect-tense-is-typically-used-to-describe-recent-research-with-sev",
+     "title": "The present perfect tense is typically used to describe recent research with several contributors",
+     "page": 129,
+     "endPage": 129,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "for-reference-to-single-investigations-in-the-past-the-simple-past-tense-is-norm",
+     "title": "For reference to single investigations in the past, the simple past tense is normally used",
+     "page": 129,
+     "endPage": 129,
+     "phraseCount": 9,
+     "grid": true
+    }
+   ],
+   "phraseCount": 42,
+   "hasIntro": true
+  },
+  {
+   "id": "writing-abstracts",
+   "title": "Writing Abstracts",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 130,
+   "endPage": 132,
+   "printedStart": 129,
+   "printedEnd": 131,
+   "subsections": [
+    {
+     "id": "highlighting-the-importance-of-the-topic",
+     "title": "Highlighting the importance of the topic",
+     "page": 130,
+     "endPage": 130,
+     "phraseCount": 12,
+     "grid": false
+    },
+    {
+     "id": "reference-to-current-literature",
+     "title": "Reference to current literature",
+     "page": 131,
+     "endPage": 131,
+     "phraseCount": 11,
+     "grid": false
+    },
+    {
+     "id": "identification-of-a-knowledge-gap",
+     "title": "Identification of a knowledge gap",
+     "page": 131,
+     "endPage": 131,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "aim-of-the-current-study",
+     "title": "Aim of the current study",
+     "page": 131,
+     "endPage": 131,
+     "phraseCount": 6,
+     "grid": true
+    },
+    {
+     "id": "indication-of-methods-used",
+     "title": "Indication of methods used",
+     "page": 132,
+     "endPage": 132,
+     "phraseCount": 10,
+     "grid": false
+    },
+    {
+     "id": "statement-of-key-findings",
+     "title": "Statement of key findings",
+     "page": 132,
+     "endPage": 132,
+     "phraseCount": 15,
+     "grid": false
+    },
+    {
+     "id": "implications-and-or-the-value-of-the-current-study",
+     "title": "Implications and/or the value of the current study",
+     "page": 132,
+     "endPage": 132,
+     "phraseCount": 14,
+     "grid": false
+    }
+   ],
+   "phraseCount": 78,
+   "hasIntro": true
+  },
+  {
+   "id": "writing-acknowledgements",
+   "title": "Writing Acknowledgements",
+   "part": "general-functions",
+   "kind": "phrases",
+   "startPage": 133,
+   "endPage": 134,
+   "printedStart": 132,
+   "printedEnd": 133,
+   "subsections": [
+    {
+     "id": "general-phrases",
+     "title": "General phrases",
+     "page": 133,
+     "endPage": 134,
+     "phraseCount": 20,
+     "grid": true
+    }
+   ],
+   "phraseCount": 20
+  },
+  {
+   "id": "academic-style",
+   "title": "A Note on Academic Style",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 136,
+   "endPage": 138,
+   "printedStart": 135,
+   "printedEnd": 137,
+   "textLength": 6612
+  },
+  {
+   "id": "style-in-academic-presentations",
+   "title": "A Note on Style in Academic Presentations",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 139,
+   "endPage": 141,
+   "printedStart": 138,
+   "printedEnd": 140,
+   "textLength": 4076
+  },
+  {
+   "id": "british-and-us-spelling",
+   "title": "A Note on British and US Spelling",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 142,
+   "endPage": 142,
+   "printedStart": 141,
+   "printedEnd": 141,
+   "textLength": 1371
+  },
+  {
+   "id": "gender-neutral-language",
+   "title": "A Note on Using Gender-Neutral Language",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 143,
+   "endPage": 143,
+   "printedStart": 142,
+   "printedEnd": 142,
+   "textLength": 1537
+  },
+  {
+   "id": "punctuation",
+   "title": "A Note on Punctuation",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 144,
+   "endPage": 144,
+   "printedStart": 143,
+   "printedEnd": 143,
+   "textLength": 2424
+  },
+  {
+   "id": "article-use",
+   "title": "A Note on Article Use",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 145,
+   "endPage": 146,
+   "printedStart": 144,
+   "printedEnd": 145,
+   "textLength": 2387
+  },
+  {
+   "id": "sentence-structure",
+   "title": "A Note on Sentence Structure",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 147,
+   "endPage": 148,
+   "printedStart": 146,
+   "printedEnd": 147,
+   "textLength": 3699
+  },
+  {
+   "id": "paragraph-structure",
+   "title": "A Note on Paragraph Structure",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 149,
+   "endPage": 149,
+   "printedStart": 148,
+   "printedEnd": 148,
+   "textLength": 2607
+  },
+  {
+   "id": "the-writing-process",
+   "title": "A Note on the Writing Process",
+   "part": "notes",
+   "kind": "notes",
+   "startPage": 150,
+   "endPage": 151,
+   "printedStart": 149,
+   "printedEnd": 150,
+   "textLength": 5427
+  },
+  {
+   "id": "connecting-ideas",
+   "title": "A List of Words and Phrases for Connecting Ideas",
+   "part": "useful-lists",
+   "kind": "notes",
+   "startPage": 153,
+   "endPage": 153,
+   "printedStart": 152,
+   "printedEnd": 152,
+   "textLength": 2340
+  },
+  {
+   "id": "commonly-used-verbs",
+   "title": "A List of Commonly Used Verbs",
+   "part": "useful-lists",
+   "kind": "notes",
+   "startPage": 154,
+   "endPage": 155,
+   "printedStart": 153,
+   "printedEnd": 154,
+   "textLength": 7799
+  },
+  {
+   "id": "commonly-confused-words",
+   "title": "A List of Commonly Confused Words",
+   "part": "useful-lists",
+   "kind": "notes",
+   "startPage": 156,
+   "endPage": 157,
+   "printedStart": 155,
+   "printedEnd": 156,
+   "textLength": 3075
+  },
+  {
+   "id": "evidence-and-collocations",
+   "title": "The Word Evidence and some of its Common Collocations",
+   "part": "useful-lists",
+   "kind": "notes",
+   "startPage": 158,
+   "endPage": 159,
+   "printedStart": 157,
+   "printedEnd": 158,
+   "textLength": 3533
+  }
+ ]
+}

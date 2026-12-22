@@ -1,0 +1,9 @@
+{
+  "name": "academic-phrasebank-builder",
+  "private": true,
+  "type": "module",
+  "description": "One-time build tool: regenerates the Academic Phrasebank skill data files from the source PDF.",
+  "dependencies": {
+    "pdfjs-dist": "4.10.38"
+  }
+}
